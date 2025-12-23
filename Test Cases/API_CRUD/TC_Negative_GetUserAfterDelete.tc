@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Negative_GetUserAfterDelete</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba94aece-c5b2-4b9e-9c65-94dff51a2f1d</testCaseGuid>
+</TestCaseEntity>
